@@ -1,0 +1,31 @@
+/* Zerando e atribuinho características padrões para os elementos */
+
+
+#sobre {
+   background-image: url("../img/laboratorio_informatica_450-1.jpg");
+   background-repeat: no-repeat;
+   background-size: 100%;
+   padding-top: 100px;
+   height: 100vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.sobre-texto {
+   background-color: rgba(18, 62, 104, 0.9);
+   color: white;
+   width: 700px;
+   margin-left: 50px;
+   padding: 25px;
+   text-align: justify;
+   border-radius: 10px;
+   
+}
+
+.sobre-texto p {
+   margin-bottom: 10px;
+   line-height: 26px;
+   /* line-height: 30px; */
+}
+

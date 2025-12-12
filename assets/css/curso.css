@@ -1,0 +1,105 @@
+/* Zerando e atribuinho características padrões para os elementos */
+
+
+#container-cursos{
+   width: 1500px;
+   margin: auto;
+   height: 600px;
+   display: flex;
+   flex-wrap: wrap;
+   gap: 20px;
+   justify-content: center;
+}
+#cursos h2{
+   margin-top: 100px;
+   text-align: center;
+}
+#cursos {
+   background: linear-gradient(#0000005e, #0b0b33);
+   padding: 150px 50px 35px 50px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+}
+
+.curso-ti {
+   display: flex;
+   width: 400px;
+   background-color: rgb(135, 214, 224);
+   /* margin-top: 50px; */
+   /* margin-left: 40px; */
+   flex-direction: column;
+   
+   /* justify-content: center; */
+   /* align-self: center; */
+   /* gap: 20px; */
+   height: 200px;
+   border: 2px solid rgb(135, 214, 224);
+   border-radius: 25px;
+   padding: 20px 10px 30px 20px;
+}
+
+.curso-ti:hover {
+   width: 430px;
+   box-shadow: 0 0 15px rgb(135, 214, 224);
+}
+
+.curso-ti img {
+   width: 50px;
+   /* height: 50px; */
+   display: inline-block;
+   margin-right: 10px;
+}
+
+.curso-ti h3 {
+   display: inline-block;
+   margin-bottom: 20px;
+   font-weight: 800;
+}
+
+.curso-ti ul {
+   list-style: none;
+   color: black;
+}
+
+.tec-infor {
+   color: darkgreen;
+}
+
+.front-end {
+   color: #0f7de4;
+}
+
+.back-end {
+   color: darkred;
+}
+
+.design-grafico {
+   color: #070707;
+}
+
+.tec-ia {
+   color: #0f7de4;
+}
+
+.programador {
+   color: darkred;
+}
+
+@media (max-width: 540px){
+   #container-cursos{
+      flex-wrap: nowrap;
+      flex-direction: column;
+       align-items: center;
+       width: auto;
+   }
+   #cursos{
+      height: 1800px;
+      align-items: center;
+      justify-items: center;
+   }
+}
+
+@media (max-width: 960px) {
+   
+}

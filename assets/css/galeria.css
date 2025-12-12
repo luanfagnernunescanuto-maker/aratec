@@ -1,0 +1,42 @@
+/* Zerando e atribuinho características padrões para os elementos */
+
+
+
+
+
+#galeria {
+   background: linear-gradient(#0b0b33, #123e68);
+   padding: 150px 20px 50px 20px;
+   margin: auto;
+   height: 900px;
+}
+
+.galeria-fotos {
+   margin: 0 auto;
+   width: 1500px;
+   display: flex;
+   flex-wrap: wrap;
+   gap: 40px;
+   justify-content: center;
+}
+
+.foto {
+   /* display: inline-block; */
+}
+
+.foto img {
+   width: 400px;
+   height: 250px;
+   border-radius: 10px;
+}
+
+.foto img:hover {
+   /* width: 410px; */
+   scale: 1.2;
+   opacity: .8;
+}
+
+.foto p {
+   text-align: center;
+}
+

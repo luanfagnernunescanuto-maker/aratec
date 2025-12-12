@@ -1,0 +1,123 @@
+/* Zerando e atribuinho características padrões para os elementos */
+
+
+#contato {
+   background: linear-gradient( #123e68, #0b0b33);
+   padding: 150px 20px 50px 20px;
+   margin: auto;
+   height: 900px;
+}
+
+.mensagem-imagem{
+   margin-top: 60px;
+   /* container > FLEXIVEL */
+   display: flex;
+   /* ESPAÇAMENTO ENTRE OS [ITENS] */
+   gap: 80px;
+   /* justify-content > alinhamento do eixo PRINCIPAL */
+   justify-content: center;
+   /* align-items > alinhamenro do eixo SECUNDÁRIO */
+   align-items: center;
+}
+
+
+.contato-mensagem{
+   display: inline-block;
+   background-color: #527092;
+   width: 600px;
+   padding: 20px;
+   border-radius: 25px;
+}
+
+.contato-mensagem input, 
+.contato-mensagem textarea{
+   display: flex;
+   margin: 10px 0;
+   width: 420px;
+   height: 30px;
+   border-radius: 5px;
+   padding: 5px;
+}
+
+.contato-mensagem textarea{
+   height: 90px;
+}
+
+.contato-mensagem input[type="submit"]{
+   width: 100px;
+   height: 40px;
+   background-color: #008b8b;
+   color: white;
+}
+
+.contato-mensagem input[type="submit"]:hover{
+   background-color: #003f69;
+   scale: 1.1;
+}
+
+.contato-imagem{
+   width: 650px;
+}
+
+.contato-imagem img{
+   width: 650px;
+   border-radius: 25px;
+}
+
+@media (max-width: 540px){
+   .mensagem-imagem{
+      flex-direction: column;
+      gap: 20px;
+   }
+   .contato-mensagem{
+      width: 480px;
+   }
+   
+   .contato-imagem img{
+   width: 480px;
+}
+.contato-imagem{
+   width: 480px;
+}
+
+#contato {
+  
+   height: auto;
+}
+}
+
+@media (max-width: 960px){
+      .mensagem-imagem{
+      flex-direction: column;
+      gap: 40px;
+   }
+   #contato {
+   height: auto;
+}
+  
+}
+@media (min-width: 961px) and (max-width: 1320px){
+    .mensagem-imagem{
+      flex-direction: column;
+      gap: 20px;
+   }
+      #contato {
+   height: auto;
+}
+ .contato-mensagem{
+      width: 800px;
+   }
+   
+   .contato-imagem img{
+   width: 800px;
+}
+.contato-imagem{
+   width: 800px;
+}
+
+#contato {
+  
+   height: auto;
+}
+}
+
